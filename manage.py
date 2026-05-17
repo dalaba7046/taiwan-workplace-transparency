@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
 Created: 2026-05-17
-Author: Taiwan Workplace Transparency contributors
+Author: Johnny Liu
 Description: Django 專案管理指令入口。
 
 Development Notes:

@@ -1,6 +1,6 @@
 """
 Created: 2026-05-17
-Author: Taiwan Workplace Transparency contributors
+Author: Johnny Liu
 Description: 檢舉與公司回應 views。
 
 Development Notes:

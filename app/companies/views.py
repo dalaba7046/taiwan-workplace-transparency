@@ -1,6 +1,6 @@
 """
 Created: 2026-05-17
-Author: Taiwan Workplace Transparency contributors
+Author: Johnny Liu
 Description: 公司搜尋與公司頁 views。
 
 Development Notes:

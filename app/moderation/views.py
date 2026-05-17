@@ -1,6 +1,6 @@
 """
 Created: 2026-05-17
-Author: Taiwan Workplace Transparency contributors
+Author: Johnny Liu
 Description: 審核流程 views。
 
 Development Notes:

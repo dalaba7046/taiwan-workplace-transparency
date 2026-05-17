@@ -41,6 +41,7 @@ Do not implement the full app yet. The first code milestone should focus on data
 - [docs/mvp_scope.md](docs/mvp_scope.md): MVP scope and first implementation milestone.
 - [docs/data_model.md](docs/data_model.md): proposed entities, relationships, and invariants.
 - [docs/review_flow.md](docs/review_flow.md): submission, moderation, reporting, and company response flows.
+- [docs/development_roadmap.md](docs/development_roadmap.md): working checklist for Django MVP development and commit reviews.
 
 ## Development
 

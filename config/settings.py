@@ -1,6 +1,6 @@
 """
 Created: 2026-05-17
-Author: Taiwan Workplace Transparency contributors
+Author: Johnny Liu
 Description: Django 專案設定，集中管理 apps、資料庫、模板與環境變數。
 
 Development Notes:

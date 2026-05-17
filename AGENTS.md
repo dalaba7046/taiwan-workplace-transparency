@@ -165,7 +165,7 @@ Prefer a modern full-stack web architecture.
 
 Recommended stack:
 
-- Python 3.12+
+- Python 3.13+
 - Django 5.2 LTS
 - PostgreSQL
 - Django ORM
