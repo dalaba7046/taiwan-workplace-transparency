@@ -1,13 +1,39 @@
-# Python-generated files
+# Python generated files
 __pycache__/
 *.py[oc]
+*.pyo
 build/
 dist/
 wheels/
 *.egg-info
 .pytest_cache/
 .ruff_cache/
+
+# Test and coverage output
+.coverage
+coverage.xml
+htmlcov/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local Codex configuration and project skills
+.codex/
+
+# Local databases
 db.sqlite3
+db.sqlite3-*
+*.sqlite3
 
 # Virtual environments
 .venv
+venv/
+env/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
