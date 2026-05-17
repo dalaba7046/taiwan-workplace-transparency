@@ -8,8 +8,10 @@ Development Notes:
 - 公司測試要確保資料支援評論、薪資與面試經驗彙整。
 - 不測黑名單或情緒化排行，因為那不是產品方向。
 """
-from django.test import TestCase
+from django.contrib import admin
+from django.test import SimpleTestCase, TestCase
 
+from .admin import CompanyAdmin
 from .models import Company
 
 
@@ -43,3 +45,16 @@ class CompanyModelTests(TestCase):
         )
 
         self.assertEqual(company.normalized_name, "taiwan-test-company")
+
+
+class CompanyAdminTests(SimpleTestCase):
+    def test_search_fields_include_normalized_name(self):
+        model_admin = CompanyAdmin(Company, admin.site)
+
+        self.assertIn("normalized_name", model_admin.search_fields)
+
+    def test_timestamps_are_readonly(self):
+        model_admin = CompanyAdmin(Company, admin.site)
+
+        self.assertIn("created_at", model_admin.readonly_fields)
+        self.assertIn("updated_at", model_admin.readonly_fields)

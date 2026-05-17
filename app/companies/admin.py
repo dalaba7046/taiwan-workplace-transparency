@@ -20,7 +20,7 @@ class CompanyAdmin(admin.ModelAdmin):
     list_display = ("name", "industry", "location", "website")
 
     # 搜尋支援公司名稱與基本結構化欄位，避免管理員只能靠人工翻找。
-    search_fields = ("name", "industry", "location")
+    search_fields = ("name", "normalized_name", "industry", "location")
 
     # 篩選用於資料清理與審核輔助，不用來製造公開排行。
     list_filter = ("industry", "location")
